@@ -30,7 +30,7 @@ const UserProfile = () => {
         <div>
           <p className="font-semibold text-xl dark:text-gray-200"> M.A.MOHEET </p>
           <p className="text-gray-500 text-sm dark:text-gray-400">  Software Engineer   </p>
-          <p className="text-gray-500 text-sm font-semibold dark:text-gray-400"> hayankk353@gmail.com </p>
+          <p className="text-gray-500 text-sm font-semibold dark:text-gray-400"> hayank353@gmail.com </p>
         </div>
       </div>
       <div>
